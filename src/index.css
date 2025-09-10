@@ -1,0 +1,42 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cont {
+    min-height: 100vh;
+    background-image: url("/luca-bravo-zAjdgNXsMeg-unsplash.jpg");
+    /* خلفيتك */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.weather-card {
+    border-radius: 40px;
+    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 5px 8px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    color: white;
+}
+
+.weather-icon {
+    width: 80px;
+    margin-top: 15px;
+}
+
+.search-input {
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    transition: 0.8s;
+}
+
+.search-input:focus {
+    transform: scale(1.09);
+    box-shadow: 0 0 15px #00f0ff;
+}
